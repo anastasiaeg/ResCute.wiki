@@ -42,3 +42,13 @@
 ### Special needs tags
 * Uid
 * Tag name
+
+### Types
+* Uid
+* Type [Breeds..., Gerbil, Hamster, Mouse, Rat, Guinea pig, Ferret, Chinchilla, Rabbit, gecko, turtle, hermit crab, parrot, bearded dragons, frog, tortoise, sugar glider, goat, horse, cow, llama, etc]
+* Picture
+* Description
+* Live span
+* Feeding
+* Housing
+* Bahavior tags
