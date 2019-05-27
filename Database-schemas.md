@@ -4,6 +4,7 @@
 * LastName
 * Email
 * Password
+* Profile picture Url
 
 ### Shelter
 * Uid
@@ -28,9 +29,11 @@
 * Age [Baby, Young, Adult, Old]
 * Hair (Except Fish/Reptiles/Birds) [Long, Medium, Short, Naked, Curly]
 * Coat Coloring (Except Fish/Reptiles/Birds) [Stripes, Spots, Gray, Black, Red, Light brown, Brown, Dark brown, Orange, etc]
-* Special Needs [None, needs tag]
-* Behavior tags [Playful, Good with kids, etc]
-* About me (string)
+* Needs [None, needs tag]
+* Unique traits [No ear, etc]
+* Behavior traits [Playful, Good with kids, etc]
+* About me
+* Pictures
 
 ### Behavior tags
 * Uid
@@ -39,7 +42,3 @@
 ### Special needs tags
 * Uid
 * Tag name
-
-### Profile pictures
-* Uid
-* Url
