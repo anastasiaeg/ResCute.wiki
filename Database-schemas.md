@@ -35,13 +35,13 @@
 * About me
 * Pictures
 
-### Behavior tags
+### Behavior traits
 * Uid
-* Tag name
+* Trait name
 
-### Special needs tags
+### Unique traits
 * Uid
-* Tag name
+* Trait name
 
 ### Types
 * Uid
