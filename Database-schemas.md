@@ -22,7 +22,7 @@
 
 ### Pets
 * Uid
-* Category [Cats, Dogs, Birds, Small Pet, Barnyard, Fish, Reptiles]
+* Category [Cats, Dogs, Birds, Small Pet, Bard pets, Fish, Reptiles]
 * Size [XS, Small, Medium, Large, XL]
 * Type [Breed (Dogs, Cats, Birds, Fish), Species (other)]
 * Sex [Male, Female]
