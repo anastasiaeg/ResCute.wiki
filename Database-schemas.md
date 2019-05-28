@@ -15,6 +15,7 @@
 * Phone
 * Hours
 * Pet fees
+* Staff
 
 ### Email activation
 * Uid
