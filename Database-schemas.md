@@ -5,6 +5,7 @@
 * Email
 * Password
 * Profile picture Url
+* About me
 
 ### Shelter
 * Uid
