@@ -24,6 +24,7 @@
 
 ### Pets
 * Uid
+* Names
 * Category [Cats, Dogs, Birds, Small Pet, Barn pets, Fish, Reptiles]
 * Size [XS, Small, Medium, Large, XL]
 * Type [Breed (Dogs, Cats, Birds, Fish), Species (other)]
@@ -31,7 +32,6 @@
 * Age [Baby, Young, Adult, Old]
 * Hair (Except Fish/Reptiles/Birds) [Long, Medium, Short, Naked, Curly]
 * Coat Coloring (Except Fish/Reptiles/Birds) [Stripes, Spots, Gray, Black, Red, Light brown, Brown, Dark brown, Orange, etc]
-* Unique traits [No ear, etc]
 * Behavior traits [Playful, Good with kids, etc]
 * About me
 * Pictures
